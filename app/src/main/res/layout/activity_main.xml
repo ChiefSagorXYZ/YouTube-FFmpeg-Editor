@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="YouTube + FFmpeg Editor"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="প্রথমে সোর্স ভিডিও, তারপর আলাদা Loop ভিডিও নির্বাচন করুন।"
+            android:textSize="14sp"
+            android:paddingBottom="20dp" />
+
+        <EditText
+            android:id="@+id/sourceUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="নিজের/অনুমোদিত ভিডিওর URL"
+            android:inputType="textUri"
+            android:singleLine="true" />
+
+        <Button
+            android:id="@+id/selectSource"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="সোর্স ভিডিও নির্বাচন করুন" />
+
+        <TextView
+            android:id="@+id/sourceName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="কোনো সোর্স ভিডিও নির্বাচন করা হয়নি"
+            android:padding="8dp" />
+
+        <Button
+            android:id="@+id/selectLoop"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="আলাদা Loop ভিডিও নির্বাচন করুন" />
+
+        <TextView
+            android:id="@+id/loopName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="কোনো Loop ভিডিও নির্বাচন করা হয়নি"
+            android:padding="8dp" />
+
+        <Button
+            android:id="@+id/startProcess"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="প্রসেসিং শুরু করুন" />
+
+        <ProgressBar
+            android:id="@+id/progress"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            android:visibility="gone"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/status"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="প্রস্তুত"
+            android:paddingTop="12dp" />
+    </LinearLayout>
+</ScrollView>
